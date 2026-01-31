@@ -1,0 +1,5 @@
+Status noted.
+
+If the dependency is not resolved by Thursday, proceed without it. We can patch the gap later if needed.
+
+—JW

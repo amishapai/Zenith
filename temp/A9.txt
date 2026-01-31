@@ -1,0 +1,5 @@
+Saw the note — thanks for calling this out.
+
+I think the concern is valid, but the impact is manageable. Let’s document it and keep going rather than block on it.
+
+—Apala

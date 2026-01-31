@@ -1,0 +1,5 @@
+Hey,
+
+I took a look at the document and the overall direction makes sense. There are a couple of areas where we might want to simplify, but nothing blocking at this point. Let’s discuss live and decide quickly.
+
+—Apala

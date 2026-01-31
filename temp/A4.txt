@@ -1,0 +1,5 @@
+Hey Alex,
+
+I don’t think we need to overthink this. The simpler option gets us most of the value with less overhead. Happy to revisit later if needed, but I’d suggest we proceed.
+
+—A

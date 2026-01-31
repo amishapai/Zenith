@@ -1,0 +1,5 @@
+Reviewed the proposal.
+
+The core idea works. Execution needs tightening, particularly around ownership and timelines. Address those points and resend.
+
+—JW
